@@ -1,3 +1,5 @@
+
+
 name: Generate Profile Assets
 
 on:
@@ -8,14 +10,50 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  github-metrics:
+  generate:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
-      # Step 1: Generate Metrics Classic Card (commits directly to output branch via API)
-      - name: Generate Metrics Classic Card
+      # 1. Checkout main
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Contribution snake (light + dark)
+      - name: Generate snake
+        uses: Platane/snk/svg-only@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          github_user_name: prashantgardhe
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      # 3. Publish snake to the output branch (creates the branch if missing)
+      - name: Deploy snake to output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/assets
+          cp dist/*.svg /tmp/assets/
+          if git ls-remote --exit-code --heads origin output > /dev/null 2>&1; then
+            git fetch origin output
+            git checkout -f -B output origin/output
+          else
+            git checkout --orphan output
+            git rm -rf . > /dev/null 2>&1 || true
+          fi
+          cp /tmp/assets/*.svg .
+          git add github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg
+          git commit -m "Update contribution snake" || echo "No changes to commit"
+          git push origin output
+
+      # 4. Metrics card (runs after the snake, so a token problem cannot block the snake)
+      - name: Generate metrics card
+        continue-on-error: true
         uses: lowlighter/metrics@latest
         with:
           filename: github-metrics.svg
@@ -27,41 +65,3 @@ jobs:
           plugin_languages: yes
           plugin_languages_limit: 8
           plugin_languages_details: bytes-size, percentage
-
-      # Step 3: Checkout repository (on main branch)
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      # Step 4: Generate Snake SVGs
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: prashantgardhe
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      # Step 5: Generate Activity Graph
-      - name: Generate Activity Graph
-        uses: maurodesouza/github-readme-activity-graph-action@v1
-        with:
-          username: prashantgardhe
-          options: theme=tokyo-night&hide_border=true&area=true
-          output_path: dist/activity-graph.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      # Step 6: Checkout output branch, copy assets, commit, and push
-      - name: Deploy Assets to Output Branch
-        run: |
-          git fetch origin output
-          git checkout output
-          cp dist/github-contribution-grid-snake.svg .
-          cp dist/github-contribution-grid-snake-dark.svg .
-          cp dist/activity-graph.svg .
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg activity-graph.svg
-          git commit -m "Update contribution assets" --allow-empty
-          git push origin output
-
-
