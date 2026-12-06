@@ -49,9 +49,9 @@ public class PrashantGardhe {
 }
 ```
 
-I'm a recent **Information Technology graduate** (**CGPA: 8.90 / 10**) with hands-on experience in **Java, Spring Boot, SQL, REST APIs, Flutter, Firebase** and **AI/ML applications**, plus data analysis and visualization with **Power BI, Excel, Pandas, NumPy and SQL**.
+I'm a **Software Developer and Data Analyst** passionate about building scalable, secure, and maintainable software and turning data into insights.
 
-I have a strong foundation in OOP, DSA, DBMS and analytical problem-solving, with a keen interest in **Software Development, Data Analytics, Data Science and Data Engineering**.
+I recently graduated with a **B.E. in Information Technology** (**CGPA: 8.90**) and have hands-on experience developing **Flutter and Java applications, REST APIs, Firebase and MongoDB backends, Power BI dashboards, and AI-powered systems**.
 
 ---
 
@@ -73,46 +73,31 @@ I have a strong foundation in OOP, DSA, DBMS and analytical problem-solving, wit
 
 ---
 
-# 🛠 Tech Stack & Tools
-
 <div align="center">
 
-### Languages & Core
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,dart&theme=dark" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=70&color=0:0F766E,100:00D4B8&text=Technical%20Skills&fontColor=ffffff&fontSize=34&animation=fadeIn" width="100%" alt="Technical Skills"/>
 
-### Backend Frameworks & Libraries
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven&theme=dark" />
+<sub><b>LANGUAGES</b></sub>
 
-### Data Analytics, Visualization & ML
-<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-00D4B8?style=flat" alt="Java"/> <img src="https://img.shields.io/badge/Python-00D4B8?style=flat" alt="Python"/> <img src="https://img.shields.io/badge/Dart-00D4B8?style=flat" alt="Dart"/> <img src="https://img.shields.io/badge/C-475569?style=flat" alt="C"/> <img src="https://img.shields.io/badge/C%2B%2B-475569?style=flat" alt="C++"/> <img src="https://img.shields.io/badge/SQL-00D4B8?style=flat" alt="SQL"/>
 
+<sub><b>FRAMEWORKS & PLATFORMS</b></sub>
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase,azure&theme=dark" />
+<img src="https://img.shields.io/badge/Flutter-A78BFA?style=flat" alt="Flutter"/> <img src="https://img.shields.io/badge/Spring%20Boot-A78BFA?style=flat" alt="Spring Boot"/> <img src="https://img.shields.io/badge/JavaFX-A78BFA?style=flat" alt="JavaFX"/> <img src="https://img.shields.io/badge/Maven-A78BFA?style=flat" alt="Maven"/> <img src="https://img.shields.io/badge/Node.js-475569?style=flat" alt="Node.js"/> <img src="https://img.shields.io/badge/Express.js-475569?style=flat" alt="Express.js"/> <img src="https://img.shields.io/badge/REST%20APIs-475569?style=flat" alt="REST APIs"/> <img src="https://img.shields.io/badge/Azure%20AI-475569?style=flat" alt="Azure AI"/> <img src="https://img.shields.io/badge/GitHub-475569?style=flat" alt="GitHub"/> <img src="https://img.shields.io/badge/Docker-475569?style=flat" alt="Docker"/> <img src="https://img.shields.io/badge/Power%20BI-475569?style=flat" alt="Power BI"/>
 
-### Frontend, Mobile & Desktop
-<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
+<sub><b>DATA & MACHINE LEARNING</b></sub>
 
-### Developer Tools & DevOps
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,kubernetes,postman,linux&theme=dark" />
+<img src="https://img.shields.io/badge/Pandas-4ADE80?style=flat" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-4ADE80?style=flat" alt="NumPy"/> <img src="https://img.shields.io/badge/Scikit--learn-4ADE80?style=flat" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/Matplotlib-4ADE80?style=flat" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Jupyter-475569?style=flat" alt="Jupyter"/> <img src="https://img.shields.io/badge/Power%20Query-475569?style=flat" alt="Power Query"/> <img src="https://img.shields.io/badge/DAX-475569?style=flat" alt="DAX"/> <img src="https://img.shields.io/badge/Excel-475569?style=flat" alt="Excel"/>
+
+<sub><b>DATABASES</b></sub>
+
+<img src="https://img.shields.io/badge/MySQL-475569?style=flat" alt="MySQL"/> <img src="https://img.shields.io/badge/PostgreSQL-475569?style=flat" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MongoDB-475569?style=flat" alt="MongoDB"/> <img src="https://img.shields.io/badge/Firebase%20Firestore-475569?style=flat" alt="Firebase Firestore"/> <img src="https://img.shields.io/badge/SQLite-475569?style=flat" alt="SQLite"/> <img src="https://img.shields.io/badge/SQFLite-475569?style=flat" alt="SQFLite"/> <img src="https://img.shields.io/badge/NoSQL-475569?style=flat" alt="NoSQL"/>
+
+<sub><b>CORE CS</b></sub>
+
+<img src="https://img.shields.io/badge/DSA-475569?style=flat" alt="DSA"/> <img src="https://img.shields.io/badge/OOP-475569?style=flat" alt="OOP"/> <img src="https://img.shields.io/badge/DBMS-475569?style=flat" alt="DBMS"/> <img src="https://img.shields.io/badge/System%20Design-475569?style=flat" alt="System Design"/> <img src="https://img.shields.io/badge/SDLC-475569?style=flat" alt="SDLC"/> <img src="https://img.shields.io/badge/OS-475569?style=flat" alt="OS"/> <img src="https://img.shields.io/badge/JDBC-475569?style=flat" alt="JDBC"/>
 
 </div>
-
----
-
-# Skills Overview
-
-| Category | Skills |
-|:---------|:-------|
-| **Programming Languages** | Java, Python, SQL, C, C++, Dart |
-| **Data Analytics & Visualization** | Power BI, Microsoft Excel, Pandas, NumPy, Matplotlib, DAX, Power Query, Data Cleaning, Data Transformation |
-| **Backend** | Spring Boot, Node.js, Express.js, REST APIs, JDBC, System Design, ETL Processes, Data Pipelines |
-| **Frontend** | Flutter, Flutter Web, JavaFX |
-| **Databases** | MySQL, PostgreSQL, MongoDB, MongoDB Atlas, Firebase Firestore, SQFLite, SQLite3, NoSQL, Database Design, Data Modeling, SQL Query Optimization, Data Warehousing Concepts |
-| **Cloud & Dev Tools** | Microsoft Azure, Git, GitHub, GitLab, Docker, Kubernetes, Maven, Postman, Jupyter Notebook, Linux |
-| **Networking** | Computer Networks, TCP/IP, HTTP/HTTPS, DNS, OSI Model, Network Troubleshooting |
-| **Core CS** | Core Java, OOP, DSA, DBMS, Operating Systems, SDLC, JVM Architecture, Debugging, Linux Commands |
 
 ---
 
@@ -131,39 +116,86 @@ I have a strong foundation in OOP, DSA, DBMS and analytical problem-solving, wit
 | Statistics | ★★★☆☆ | Hypothesis Testing, Probability, Statistical Analysis |
 | Geospatial Analysis | ★★★☆☆ | GIS, Remote Sensing, Land Subsidence Research |
 
--------|:--------|
-| Machine Learning | Scikit-learn, Predictive Modeling, Feature Engineering, Random Forest classification |
-| Deep Learning | CNNs (MobileNetV3), model training & evaluation |
-| Computer Vision | Facial Emotion Recognition, ML Kit face detection |
-| Generative AI & Agents | LLM fundamentals, Google Gemini API, LangChain, Model Context Protocol (MCP), OpenAI Agent Development |
-| AI Deployment | ONNX Runtime integration |
-| Cloud AI | Microsoft Azure AI Fundamentals (AI-900, scored 900/1000) |
-| Statistics | Statistical Analysis, Hypothesis Testing, Probability & Statistics |
-| Business Intelligence | Power BI dashboards, KPIs, DAX, Power Query, trend analysis |
-| Geospatial & Research | GIS, Remote Sensing, land subsidence analysis |
-
 ---
 
-# 📌 Pinned Repositories
-
-<!-- Replace each REPO_n with your real repo name (e.g. MindEase-BackEnd), then delete the comment markers around this block. -->
-<!--
 <div align="center">
 
-<a href="https://github.com/prashantgardhe/REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin?username=prashantgardhe&repo=REPO_1&theme=tokyonight&title_color=93C5FD&text_color=BFDBFE&icon_color=A78BFA&bg_color=1A1B27&hide_border=true" alt="REPO_1" /></a>
-<a href="https://github.com/prashantgardhe/REPO_2"><img src="https://github-readme-stats.vercel.app/api/pin?username=prashantgardhe&repo=REPO_2&theme=tokyonight&title_color=93C5FD&text_color=BFDBFE&icon_color=A78BFA&bg_color=1A1B27&hide_border=true" alt="REPO_2" /></a>
-
-<br>
-
-<a href="https://github.com/prashantgardhe/REPO_3"><img src="https://github-readme-stats.vercel.app/api/pin?username=prashantgardhe&repo=REPO_3&theme=tokyonight&title_color=93C5FD&text_color=BFDBFE&icon_color=A78BFA&bg_color=1A1B27&hide_border=true" alt="REPO_3" /></a>
-<a href="https://github.com/prashantgardhe/REPO_4"><img src="https://github-readme-stats.vercel.app/api/pin?username=prashantgardhe&repo=REPO_4&theme=tokyonight&title_color=93C5FD&text_color=BFDBFE&icon_color=A78BFA&bg_color=1A1B27&hide_border=true" alt="REPO_4" /></a>
+<img src="https://capsule-render.vercel.app/api?type=soft&height=70&color=0:7C3AED,100:EC4899&text=Featured%20Projects&fontColor=ffffff&fontSize=34&animation=twinkling" width="100%" alt="Featured Projects"/>
 
 </div>
--->
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏥 <a href="https://github.com/pashu26-7/SwiftCare-Hospital-Queue-Management">SwiftCare — Hospital Queue Management</a></h3>
+
+<p>JavaFX + Firebase real-time hospital queue system. Optimised scheduling logic for 30+ concurrent users, reducing estimated patient waiting time by nearly 30%.</p>
+
+<img src="https://img.shields.io/badge/~30%25%20wait%20time%20reduction-00D4B8?style=flat" alt="~30% wait time reduction"/><br>
+<img src="https://img.shields.io/badge/JavaFX-6366F1?style=flat" alt="JavaFX"/> <img src="https://img.shields.io/badge/Firebase-6366F1?style=flat" alt="Firebase"/> <img src="https://img.shields.io/badge/Java-6366F1?style=flat" alt="Java"/> <img src="https://img.shields.io/badge/OOP-6366F1?style=flat" alt="OOP"/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🌾 <a href="https://github.com/prashantgardhe?tab=repositories">AgriMart — Agricultural Marketplace App</a></h3>
+
+<p>Scalable cross-platform Flutter app connecting farmers and buyers in real time via Firebase. Reduced API response time by 35% through caching and Firestore indexing.</p>
+
+<img src="https://img.shields.io/badge/35%25%20faster%20API-00D4B8?style=flat" alt="35% faster API"/><br>
+<img src="https://img.shields.io/badge/Flutter-6366F1?style=flat" alt="Flutter"/> <img src="https://img.shields.io/badge/Dart-6366F1?style=flat" alt="Dart"/> <img src="https://img.shields.io/badge/Firebase-6366F1?style=flat" alt="Firebase"/> <img src="https://img.shields.io/badge/Cloud%20Storage-6366F1?style=flat" alt="Cloud Storage"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🧠 <a href="https://github.com/prashantgardhe?tab=repositories">MindEase AI — Emotion Recognition Platform</a></h3>
+
+<p>AI mental wellness platform with real-time facial emotion recognition, Gemini chatbot, mood tracking and a crisis-alert workflow. Led a team of 4.</p>
+
+<img src="https://img.shields.io/badge/77.67%25%20accuracy-00D4B8?style=flat" alt="77.67% accuracy"/><br>
+<img src="https://img.shields.io/badge/Flutter-6366F1?style=flat" alt="Flutter"/> <img src="https://img.shields.io/badge/NestJS-6366F1?style=flat" alt="NestJS"/> <img src="https://img.shields.io/badge/MongoDB-6366F1?style=flat" alt="MongoDB"/> <img src="https://img.shields.io/badge/ONNX-6366F1?style=flat" alt="ONNX"/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📊 <a href="https://github.com/prashantgardhe?tab=repositories">Medicine Sales Analysis Dashboard</a></h3>
+
+<p>Interactive Power BI dashboard analysing medicine sales, revenue, profit and customer demographics with DAX and Power Query KPIs.</p>
+
+<img src="https://img.shields.io/badge/Sales%20%26%20revenue%20KPIs-00D4B8?style=flat" alt="Sales & revenue KPIs"/><br>
+<img src="https://img.shields.io/badge/Power%20BI-6366F1?style=flat" alt="Power BI"/> <img src="https://img.shields.io/badge/DAX-6366F1?style=flat" alt="DAX"/> <img src="https://img.shields.io/badge/Power%20Query-6366F1?style=flat" alt="Power Query"/> <img src="https://img.shields.io/badge/CSV-6366F1?style=flat" alt="CSV"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>💊 <a href="https://github.com/prashantgardhe?tab=repositories">Drug Database Management System</a></h3>
+
+<p>Python + SQLite application to manage and query drug data. Relational schema with optimised SQL queries for fast retrieval and filtering by name, composition, and usage.</p>
+
+
+<img src="https://img.shields.io/badge/Python-6366F1?style=flat" alt="Python"/> <img src="https://img.shields.io/badge/SQLite3-6366F1?style=flat" alt="SQLite3"/> <img src="https://img.shields.io/badge/SQL-6366F1?style=flat" alt="SQL"/> <img src="https://img.shields.io/badge/DBMS-6366F1?style=flat" alt="DBMS"/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🎓 <a href="https://github.com/prashantgardhe?tab=repositories">Student Management System</a></h3>
+
+<p>Desktop-based academic management system supporting CRUD operations, attendance tracking, and report generation with secure MySQL connectivity using JDBC.</p>
+
+
+<img src="https://img.shields.io/badge/Java-6366F1?style=flat" alt="Java"/> <img src="https://img.shields.io/badge/MySQL-6366F1?style=flat" alt="MySQL"/> <img src="https://img.shields.io/badge/JDBC-6366F1?style=flat" alt="JDBC"/> <img src="https://img.shields.io/badge/JavaFX-6366F1?style=flat" alt="JavaFX"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-# Featured Projects
+# Project Details
 
 ## 💻 Software Development Projects
 
@@ -394,12 +426,6 @@ Worked on customer-facing Flutter application features in an Agile team, transla
 
 </div>
 
-*   [**Microsoft Certified: Azure AI Fundamentals (AI-900)**](https://www.credly.com/badges/b260f14b-9ff4-4fa9-8eab-e9195953e91f/linked_in_profile) — Core AI Concepts, Machine Learning Fundamentals, Computer Vision Basics, NLP (scored 900/1000)
-*   [**Oracle Cloud Infrastructure 2025 Certified Foundations Associate**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=56C9D7174CAA6B0294F99E88D31DBB827D3350694944491E68532D1CDDFC32AF) — Cloud concepts, core OCI services, billing and cost management, governance and administration
-*   [**Agentic AI Certified Foundations Associate**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=590740C94270B940DA1FE2DCFB8A4730679A2137AFFDEEC0AD55AD2DEF896010) — AI Agents, LangChain, Model Context Protocol (MCP), OpenAI Agent Development
-*   [**AWS Solutions Architecture Job Simulation**](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/pmnMSL4QiQ9JCgE3W/kkE9HyeNcw6rwCRGw_pmnMSL4QiQ9JCgE3W_5GEmM5eh9jEw9sk92_1751823844846_completion_certificate.pdf) — Cloud architecture design and deployment, AWS core services
-*   [**Tata GenAI Powered Data Analytics Job Simulation**](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_5GEmM5eh9jEw9sk92_1751654691181_completion_certificate.pdf) — Predictive analytics, AI for business strategy
-
 ---
 
 # Education
@@ -491,16 +517,6 @@ currently:
 
 ---
 
-# Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/prashantgardhe/prashantgardhe/output/activity-graph.svg" alt="Contribution Activity Graph" />
-
-</div>
-
----
-
 ──────────────────────────────────────────────────────────
 
 <div align="center">
@@ -515,7 +531,7 @@ currently:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:5B21B6,50:7C3AED,100:2563EB"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:0F766E,50:0EA5E9,100:6366F1&animation=twinkling"/>
 
 ### Thanks for visiting my profile!
 
