@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:5B21B6,50:7C3AED,100:2563EB&text=Prashant%20Gardhe&fontColor=ffffff&fontSize=55&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%2FML%20%26%20Data%20Science&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:5B21B6,50:7C3AED,100:2563EB&text=Prashant%20Gardhe&fontColor=ffffff&fontSize=55&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%2FML%20Enthusiast&descAlignY=58" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1200&color=7C3AED&center=true&vCenter=true&width=900&lines=Software+Developer;Java+%26+Spring+Boot+Developer;Data+Analyst+%7C+Power+BI+%7C+SQL;AI%2FML+%26+Data+Science;Backend+%E2%80%A2+Cloud+%E2%80%A2+Data+%E2%80%A2+AI;Always+Learning+Always+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1200&color=7C3AED&center=true&vCenter=true&width=900&lines=Software+Developer;Java+Backend+Developer;Data+Analyst;AI%2FML+Engineer;Backend+%E2%80%A2+Cloud+%E2%80%A2+Data+%E2%80%A2+AI;Always+Learning+Always+Building" />
 
 <br>
 
@@ -15,26 +15,17 @@
 
 <br><br>
 
-<!-- Replace PORTFOLIO_URL with your portfolio link -->
-<a href="PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/prashant-gardhe-012953325">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:gardheprashant221@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/pashu26-7">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+<a href="https://prashantgardhe.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/prashant-gardhe-012953325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:gardheprashant101@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/prashantgardhe"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=pashu26-7&style=for-the-badge&color=7C3AED&label=Profile+Views" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=prashantgardhe&style=for-the-badge&color=7C3AED&label=Profile+Views" alt="Profile Views" />
 
-![](https://img.shields.io/github/followers/pashu26-7?label=Followers&style=flat-square&color=2563EB)
-![](https://img.shields.io/github/stars/pashu26-7?affiliations=OWNER&style=flat-square&color=7C3AED)
+![](https://img.shields.io/github/followers/prashantgardhe?label=Followers&style=flat-square&color=2563EB)
+![](https://img.shields.io/github/stars/prashantgardhe?affiliations=OWNER&style=flat-square&color=7C3AED)
 
 </div>
 
@@ -78,9 +69,7 @@ I have a strong foundation in OOP, DSA, DBMS and analytical problem-solving, wit
 
 ## Open To
 
-**Software Track:** ✔ Software Developer | ✔ Backend Developer | ✔ Java Developer | ✔ Flutter / Full Stack Developer
-
-**Data & AI Track:** ✔ Data Analyst | ✔ Business Intelligence Analyst | ✔ Data Scientist (Entry Level) | ✔ Data Engineer (Entry Level) | ✔ AI/ML Engineer
+✔ Software Developer | ✔ Backend Developer | ✔ Java Developer | ✔ Full Stack Developer | ✔ Data Analyst | ✔ Business Intelligence Analyst | ✔ Data Scientist | ✔ Data Engineer | ✔ AI/ML Engineer | ✔ Open Source Collaboration
 
 ---
 
@@ -95,9 +84,11 @@ I have a strong foundation in OOP, DSA, DBMS and analytical problem-solving, wit
 <img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven&theme=dark" />
 
 ### Data Analytics, Visualization & ML
-<img src="https://skillicons.dev/icons?i=python,pandas,numpy,sklearn,powerbi,jupyter&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" />
+<br>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 
-### Databases, Cloud & BaaS
+
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase,azure&theme=dark" />
 
 ### Frontend, Mobile & Desktop
@@ -127,8 +118,20 @@ I have a strong foundation in OOP, DSA, DBMS and analytical problem-solving, wit
 
 # AI / Machine Learning & Data Science Expertise
 
-| Domain | Details |
-|:-------|:--------|
+| Domain | Proficiency | Details |
+|:-------|:-----------:|:--------|
+| Machine Learning | ★★★★☆ | Scikit-learn, Feature Engineering, Predictive Modeling, Random Forest |
+| Deep Learning | ★★★★☆ | CNNs (MobileNetV3), model training and evaluation |
+| Computer Vision | ★★★★☆ | Facial Emotion Recognition, ML Kit face detection |
+| Generative AI & Agents | ★★★☆☆ | Google Gemini API, LangChain, MCP, OpenAI Agents |
+| AI Deployment | ★★★★☆ | ONNX Runtime integration |
+| Cloud AI | ★★★★☆ | Microsoft Azure AI Fundamentals (AI-900) |
+| Data Processing | ★★★★☆ | NumPy, Pandas, SQL, Power Query |
+| Data Visualization & BI | ★★★★☆ | Power BI, DAX, Excel, Matplotlib |
+| Statistics | ★★★☆☆ | Hypothesis Testing, Probability, Statistical Analysis |
+| Geospatial Analysis | ★★★☆☆ | GIS, Remote Sensing, Land Subsidence Research |
+
+-------|:--------|
 | Machine Learning | Scikit-learn, Predictive Modeling, Feature Engineering, Random Forest classification |
 | Deep Learning | CNNs (MobileNetV3), model training & evaluation |
 | Computer Vision | Facial Emotion Recognition, ML Kit face detection |
@@ -143,16 +146,17 @@ I have a strong foundation in OOP, DSA, DBMS and analytical problem-solving, wit
 
 # 📌 Pinned Repositories
 
-<!-- Replace REPO_NAME below with your actual repo names (MindEase, AgriMart, SwiftCare, Drug DB, Medicine Sales Dashboard), then uncomment. -->
+<!-- Replace each REPO_n with your real repo name (e.g. MindEase-BackEnd), then delete the comment markers around this block. -->
 <!--
 <div align="center">
 
-<a href="https://github.com/pashu26-7/REPO_NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin?username=pashu26-7&repo=REPO_NAME&theme=tokyonight" alt="REPO_NAME" />
-</a>
-<a href="https://github.com/pashu26-7/REPO_NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin?username=pashu26-7&repo=REPO_NAME&theme=tokyonight" alt="REPO_NAME" />
-</a>
+<a href="https://github.com/prashantgardhe/REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin?username=prashantgardhe&repo=REPO_1&theme=tokyonight&title_color=93C5FD&text_color=BFDBFE&icon_color=A78BFA&bg_color=1A1B27&hide_border=true" alt="REPO_1" /></a>
+<a href="https://github.com/prashantgardhe/REPO_2"><img src="https://github-readme-stats.vercel.app/api/pin?username=prashantgardhe&repo=REPO_2&theme=tokyonight&title_color=93C5FD&text_color=BFDBFE&icon_color=A78BFA&bg_color=1A1B27&hide_border=true" alt="REPO_2" /></a>
+
+<br>
+
+<a href="https://github.com/prashantgardhe/REPO_3"><img src="https://github-readme-stats.vercel.app/api/pin?username=prashantgardhe&repo=REPO_3&theme=tokyonight&title_color=93C5FD&text_color=BFDBFE&icon_color=A78BFA&bg_color=1A1B27&hide_border=true" alt="REPO_3" /></a>
+<a href="https://github.com/prashantgardhe/REPO_4"><img src="https://github-readme-stats.vercel.app/api/pin?username=prashantgardhe&repo=REPO_4&theme=tokyonight&title_color=93C5FD&text_color=BFDBFE&icon_color=A78BFA&bg_color=1A1B27&hide_border=true" alt="REPO_4" /></a>
 
 </div>
 -->
@@ -197,7 +201,7 @@ Client (Flutter App) ──[ REST APIs / JSON ]──➔ Backend (NestJS / Node.
 | ML | MobileNetV3 CNN, Deep Learning, Computer Vision |
 | Scale | 62 screens, 58 REST endpoints, 14 MongoDB collections |
 | Security | Dual-token JWT, Role-Based Access Control |
-| Repository | [GitHub](https://github.com/pashu26-7) |
+| Repository | [GitHub](https://github.com/prashantgardhe) |
 
 </details>
 
@@ -226,7 +230,7 @@ Flutter Client (Provider / GetX) ──[ Real-time Sync ]──➔ Firebase (Aut
 |----------|---------|
 | Stack | Flutter, Dart, Firebase (Authentication, Firestore, Cloud Storage), Provider, GetX, Git, GitHub |
 | Performance | 35% faster API response |
-| Repository | [GitHub](https://github.com/pashu26-7) |
+| Repository | [GitHub](https://github.com/prashantgardhe) |
 
 </details>
 
@@ -254,7 +258,7 @@ Desktop Client (JavaFX) ──[ Real-time Listeners ]──➔ Firebase Realtime
 |----------|---------|
 | Stack | Java, JavaFX, Firebase, OOP, Real-time Database, UI/UX Design |
 | Performance | ~30% reduction in estimated waiting time |
-| Repository | [GitHub](https://github.com/pashu26-7) |
+| Repository | [GitHub](https://github.com/prashantgardhe) |
 
 </details>
 
@@ -280,7 +284,7 @@ Interactive Power BI dashboard analyzing medicine sales, revenue, profit, and cu
 |----------|---------|
 | Stack | Power BI, DAX, Power Query, CSV, Data Modeling, Data Visualization |
 | Impact | Business insights on sales, revenue and profit |
-| Repository | [GitHub](https://github.com/pashu26-7) |
+| Repository | [GitHub](https://github.com/prashantgardhe) |
 
 </details>
 
@@ -302,7 +306,7 @@ Python and SQLite application to manage, store, and retrieve drug-related inform
 | Category | Details |
 |----------|---------|
 | Stack | Python, SQLite3, SQL, DBMS Concepts |
-| Repository | [GitHub](https://github.com/pashu26-7) |
+| Repository | [GitHub](https://github.com/prashantgardhe) |
 
 </details>
 
@@ -454,18 +458,10 @@ currently:
 
 <div align="center">
 
-<a href="mailto:gardheprashant221@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/prashant-gardhe-012953325">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/pashu26-7">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<a href="mailto:gardheprashant101@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/prashant-gardhe-012953325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/prashantgardhe"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://prashantgardhe.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
 
@@ -475,22 +471,31 @@ currently:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pashu26-7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=pashu26-7&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://streak-stats.demolab.com?user=prashantgardhe&theme=tokyonight&hide_border=true&background=1A1B27&ring=93C5FD&fire=93C5FD&currStreakLabel=93C5FD&currStreakNum=BFDBFE&sideNums=BFDBFE&sideLabels=93C5FD&dates=7DD3FC" alt="Streak Stats" />
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=pashu26-7&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+<img width="100%" src="https://raw.githubusercontent.com/prashantgardhe/prashantgardhe/output/github-metrics.svg" alt="GitHub Metrics" />
 
 </div>
 
 ---
 
-# GitHub Achievements
+# Contribution Snake
 
 <div align="center">
 
-[![trophy](https://github-trophies.devomb.com/?username=pashu26-7&theme=tokyonight&no-bg=true&no-frame=true&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
+<img src="https://raw.githubusercontent.com/prashantgardhe/prashantgardhe/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Grid Snake" />
+
+</div>
+
+---
+
+# Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/prashantgardhe/prashantgardhe/output/activity-graph.svg" alt="Contribution Activity Graph" />
 
 </div>
 
